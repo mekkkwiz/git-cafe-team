@@ -27,6 +27,7 @@ h1 {
   font: 600 clamp(44px, 8vw, 72px)/1.1 'Prompt', sans-serif;
   color: var(--brown);
 }
+.logo { display: block; width: min(360px, 80vw); height: auto; margin: 0 auto; }
 .sub { margin: 0; color: var(--muted); }
 
 main {
