@@ -1,0 +1,14 @@
+index.html
+  h_f3b97ddc24d175 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "118930b951ef2541faad0fb6c13ffe7688d40796",
+  "prompts": {},
+  "humans": {
+    "h_f3b97ddc24d175": {
+      "author": "apinya-tha <mx.apinya@gmail.com>"
+    }
+  }
+}
