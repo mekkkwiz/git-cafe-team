@@ -1,0 +1,14 @@
+index.html
+  h_3a67a949d563d2 87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7ad9635b54056ee13015d866e1a7102951744cec",
+  "prompts": {},
+  "humans": {
+    "h_3a67a949d563d2": {
+      "author": "kanyaratprp <kanyaratp.0109@gmail.com>"
+    }
+  }
+}
